@@ -1,0 +1,6 @@
+@import "./assets/legacy.css";
+
+html { scroll-behavior: smooth; }
+body { min-width: 320px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+#root { min-height: 100vh; }
